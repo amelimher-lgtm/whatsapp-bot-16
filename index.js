@@ -186,7 +186,7 @@ client.on('message', async msg => {
 
         // Check if sender is already replied
         if (!repliedNumbers.includes(sender)) {
-            const replyMessage = 'Hello! 👋 Thanks for messaging IBETIN. We will get back to you shortly.';
+            const replyMessage = 'Hello! 👋 Thanks for messaging ibetin query.We will get back to you shortly.';
             
             await msg.reply(replyMessage);
             console.log(`✅ Auto-reply sent to new private number: ${sender}`);
@@ -401,4 +401,5 @@ app.listen(PORT, '0.0.0.0', () => {
     console.log(`🌐 Server running on port ${PORT}`);
     console.log(`📊 Visit http://localhost:${PORT} to see bot status`);
 });
+
 
